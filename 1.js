@@ -1,0 +1,11 @@
+let=5;
+console.log(x);
+let a=10;
+let b=20;
+console.log(a,b);
+let str="Khan";
+console.log(typeof str ,str);
+let hong=true;
+console.log(hong,typeof hong);
+console.log(a+b);
+console.log(a*b);
